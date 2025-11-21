@@ -30,10 +30,10 @@ create table ava1.t_sl (
 -- Создаем таблицу Цен
 create table ava1.t_price(
 "Партнер" varchar(250),
-"Код" varchar(50),
-"Атрибут" varchar(50),
+"Код" varchar(100),
 "Дата" date,
-"Максимум по полю Значение" float
+"Атрибут" varchar(100),
+"Значение" float
 )
 --Truncate table ava1.t_price
 --select sum("Значение")
@@ -81,4 +81,3 @@ create table t_spr_dol(
 "Доля Промо" float
 ) 
 --Truncate table ava1.t_spr_dol
---
