@@ -22,7 +22,7 @@ create table ava1.t_sl (
 "Вес (числитель)" float,
 "Описание изменений" varchar(500),
 "Заказ.Адрес доставки" varchar(400),
-"автор" varchar(100)
+"Aвтор" varchar(100)
 )
 --Truncate table ava1.t_sl
 
