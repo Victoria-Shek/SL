@@ -22,10 +22,12 @@ create table ava1.t_sl (
 "Вес (числитель)" float,
 "Описание изменений" varchar(500),
 "Заказ.Адрес доставки" varchar(400),
-"Aвтор" varchar(100)
+"Автор" varchar(300)
 )
 --Truncate table ava1.t_sl
 
+--select *
+--from ava1.t_sl
 
 -- Создаем таблицу Цен
 create table ava1.t_price(
