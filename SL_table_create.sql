@@ -83,3 +83,4 @@ create table t_spr_dol(
 "Доля Промо" float
 ) 
 --Truncate table ava1.t_spr_dol
+--
